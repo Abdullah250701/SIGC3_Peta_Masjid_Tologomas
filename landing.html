@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Peta Persebaran Masjid Tologomas</title>
+
+<style>
+/* ================= GLOBAL ================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f7f5; /* MINT SANGAT PUCAT */
+    color: #2f4f4f;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background: #5f8575; /* hijau mint tua */
+    color: #ffffff;
+    padding: 28px 60px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ================= KONTEN ================= */
+.main {
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* BOX UMUM */
+.box {
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ================= WARNA BOX ================= */
+.box-abstrak {
+    background: #e8f1ed; /* mint lembut */
+    border-left: 6px solid #5f8575;
+}
+
+.box-info {
+    background: #edf4f0; /* mint terang */
+    border-left: 6px solid #7fa99b;
+}
+
+.box-preview {
+    background: #f3f2ed; /* krem */
+    border-left: 6px solid #b2b8a3;
+}
+
+/* ================= JUDUL SECTION ================= */
+.box h3 {
+    background: rgba(255,255,255,0.85);
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #355f4f;
+}
+
+/* ================= TEKS ================= */
+p {
+    text-align: justify;
+    line-height: 1.8;
+    color: #2f4f4f;
+}
+
+/* ================= BADGE INFO ================= */
+.badge {
+    background: rgba(255,255,255,0.9);
+    padding: 12px 18px;
+    border-radius: 25px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #355f4f;
+}
+
+/* ================= PREVIEW ================= */
+.preview img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 1px solid #cfd8d3;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    display: block;
+    width: 240px;
+    margin: 45px auto;
+    padding: 15px;
+    background: #5f8575;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4e6f61;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+Peta Persebaran Masjid di Kelurahan Tologomas
+</div>
+
+<!-- KONTEN -->
+<div class="main">
+
+    <div class="grid">
+
+        <!-- ABSTRAK -->
+        <div class="box box-abstrak">
+            <h3>Abstrak</h3>
+            <p>
+            Peta Persebaran Masjid di Kelurahan Tologomas disusun sebagai bagian
+            dari tugas mata kuliah Sistem Informasi Geografis. Peta ini bertujuan
+            untuk menampilkan informasi spasial lokasi masjid secara visual dan
+            informatif berbasis web sehingga dapat membantu pengguna dalam
+            memahami persebaran fasilitas ibadah di wilayah tersebut.
+            </p>
+        </div>
+
+        <!-- INFORMASI -->
+        <div class="box box-info">
+            <h3>Informasi Data</h3>
+            <div class="badge">Wilayah : Kelurahan Tologomas</div>
+            <div class="badge">Objek : Masjid</div>
+            <div class="badge">Metode : SIG Berbasis Web</div>
+            <div class="badge">Sumber Data : Hasil Digitasi QGIS</div>
+        </div>
+
+    </div>
+
+    <!-- PREVIEW -->
+    <div class="box box-preview preview" style="margin-top:30px;">
+        <h3>Preview Peta</h3>
+        <img src="preview_peta.png" alt="Preview Peta Persebaran Masjid">
+    </div>
+
+    <!-- CTA -->
+    <a href="index.html" class="btn">Masuk ke Peta</a>
+
+</div>
+
+</body>
+</html>
